@@ -6,15 +6,15 @@ MSH Motion Website သည် **2D Environment** နှင့် **3D Focal Objec
 
 ## 🛠 Project Tech Stack (အသုံးပြုထားသော နည်းပညာများ)
 
-| နည်းပညာ (Technology) | အသုံးပြုရသည့် ရည်ရွယ်ချက် (Purpose) |
-| :--- | :--- |
-| **Vite** | Project ကို အမြန်ဆုံး Build လုပ်ရန်နှင့် Local Development Server အဖြစ် Run ရန်။ |
-| **Vanilla JavaScript (ES6+)** | Website ၏ အဓိက Logic များနှင့် 2D/3D အစိတ်အပိုင်းများကို ချိတ်ဆက်ထိန်းချုပ်ရန်။ |
-| **HTML5 & CSS3** | 2D Environment (နံရံ၊ ကြမ်းခင်း၊ UI Buttons, Popups) နှင့် Responsive Layout တည်ဆောက်ရန်။ |
-| **Three.js** | Blender မှ ထုတ်ပေးသော 3D Models (`.glb`) များကို Browser ပေါ်တွင် Render လုပ်ပြရန်နှင့် Click/Hover Interaction များ ပြုလုပ်ရန်။ |
-| **GSAP & ScrollTrigger** | 2D နှင့် 3D Elements များ၏ ရွေ့လျားမှု (Animations)၊ Camera Transition နှင့် Scroll ဆွဲလျှင် ဖြစ်ပေါ်မည့် Storytelling များကို ထိန်းချုပ်ရန်။ |
-| **Lenis** | User Scroll ဆွဲသည့်အခါ ညက်ညောချောမွေ့ (Smooth Scrolling) နေစေရန်။ |
-| **Blender & Draco** | 3D Asset များ ဖန်တီးရန်နှင့် ဖိုင်ဆိုဒ်သေးငယ်ပြီး Website အဖွင့်မြန်စေရန် (3D Compression)။ |
+| နည်းပညာ (Technology)          | အသုံးပြုရသည့် ရည်ရွယ်ချက် (Purpose)                                                                                                           |
+| :---------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Vite**                      | Project ကို အမြန်ဆုံး Build လုပ်ရန်နှင့် Local Development Server အဖြစ် Run ရန်။                                                              |
+| **Vanilla JavaScript (ES6+)** | Website ၏ အဓိက Logic များနှင့် 2D/3D အစိတ်အပိုင်းများကို ချိတ်ဆက်ထိန်းချုပ်ရန်။                                                               |
+| **HTML5 & CSS3**              | 2D Environment (နံရံ၊ ကြမ်းခင်း၊ UI Buttons, Popups) နှင့် Responsive Layout တည်ဆောက်ရန်။                                                     |
+| **Three.js**                  | Blender မှ ထုတ်ပေးသော 3D Models (`.glb`) များကို Browser ပေါ်တွင် Render လုပ်ပြရန်နှင့် Click/Hover Interaction များ ပြုလုပ်ရန်။              |
+| **GSAP & ScrollTrigger**      | 2D နှင့် 3D Elements များ၏ ရွေ့လျားမှု (Animations)၊ Camera Transition နှင့် Scroll ဆွဲလျှင် ဖြစ်ပေါ်မည့် Storytelling များကို ထိန်းချုပ်ရန်။ |
+| **Lenis**                     | User Scroll ဆွဲသည့်အခါ ညက်ညောချောမွေ့ (Smooth Scrolling) နေစေရန်။                                                                             |
+| **Blender & Draco**           | 3D Asset များ ဖန်တီးရန်နှင့် ဖိုင်ဆိုဒ်သေးငယ်ပြီး Website အဖွင့်မြန်စေရန် (3D Compression)။                                                   |
 
 ---
 
@@ -23,13 +23,13 @@ MSH Motion Website သည် **2D Environment** နှင့် **3D Focal Objec
 Project ကို ကိုယ့်စက်ထဲတွင် Clone ဆွဲပြီး Run နိုင်ရန် အောက်ပါ Software (၂) ခုကို စက်ထဲတွင် မဖြစ်မနေ Install လုပ်ထားရပါမည်။
 
 1. **Node.js (v18 နှင့်အထက် - LTS Version):** JavaScript code များနှင့် Vite server ကို run ရန် လိုအပ်ပါသည်။ (Node.js သွင်းလိုက်လျှင် **npm** သည် အလိုအလျောက် ပါဝင်လာပါမည်)။
-   * Download Link: [https://nodejs.org](https://nodejs.org)
+   - Download Link: [https://nodejs.org](https://nodejs.org)
 2. **Git:** GitHub မှ code များကို ရယူရန် (Clone/Pull) နှင့် မိမိရေးထားသော code များ ပြန်တင်ရန် (Push) လိုအပ်ပါသည်။
-   * Download Link: [https://git-scm.com](https://git-scm.com)
+   - Download Link: [https://git-scm.com](https://git-scm.com)
 3. **VS Code (Code Editor):** Code များ ရေးသားရန် အကြံပြုပါသည်။
-   * Download Link: [https://visualstudio.com](https://visualstudio.com)
+   - Download Link: [https://visualstudio.com](https://visualstudio.com)
 
-*(Install လုပ်ပြီးပါက Terminal/CMD ဖွင့်ပြီး `node -v`, `npm -v`, `git --version` ဟု ရိုက်စစ်ကြည့်ပါ။ Version နံပါတ်များ ပေါ်လာပါက အဆင်သင့်ဖြစ်ပါပြီ)*
+_(Install လုပ်ပြီးပါက Terminal/CMD ဖွင့်ပြီး `node -v`, `npm -v`, `git --version` ဟု ရိုက်စစ်ကြည့်ပါ။ Version နံပါတ်များ ပေါ်လာပါက အဆင်သင့်ဖြစ်ပါပြီ)_
 
 ---
 
@@ -38,26 +38,33 @@ Project ကို ကိုယ့်စက်ထဲတွင် Clone ဆွဲ�
 Team Member များအနေဖြင့် မိမိတို့စက်ထဲတွင် Project စတင် Run ရန် အောက်ပါအဆင့်များအတိုင်း လုပ်ဆောင်ပါ။
 
 ### အဆင့် (၁) GitHub မှ Project ကို Clone ဆွဲခြင်း
+
 Project ထားလိုသော Folder ထဲတွင် Terminal (သို့မဟုတ် Git Bash) ဖွင့်ပြီး အောက်ပါ command ကို ရိုက်ပါ။
+
 ```bash
-git clone https://github.com
+git clone https://github.com/Ashmoon32/msh-motion-website.git
 ```
 
 ### အဆင့် (၂) Project Folder ထဲသို့ ဝင်ရောက်ခြင်း
+
 ```bash
 cd msh-motion-website
 ```
 
 ### အဆင့် (၃) လိုအပ်သော Library များ (Dependencies) ထည့်သွင်းခြင်း
+
 `package.json` ထဲတွင် မှတ်သားထားသော Three.js, GSAP, Lenis နှင့် Vite တို့ကို စက်ထဲသို့ Download ဆွဲရန် အောက်ပါ command ကို မဖြစ်မနေ ရိုက်ရပါမည်။
+
 ```bash
 npm install
 ```
 
 ### အဆင့် (၄) Local Server စတင် Run ခြင်း
+
 ```bash
 npm run dev
 ```
+
 Command ရိုက်ပြီးပါက Browser အလိုအလျောက် ပွင့်လာမည်ဖြစ်ပြီး **`http://localhost:3000`** (သို့မဟုတ် **`http://127.0.0.1:3000`**) တွင် Website ကို စတင်မြင်တွေ့ရပါမည်။
 
 ---
@@ -112,11 +119,13 @@ msh-motion-website/
 Code များ ရေးသားရာတွင် တစ်ယောက်နှင့်တစ်ယောက် Code များ မထပ်စေရန် (Conflict မဖြစ်စေရန်) အောက်ပါ Git command များကို အစဉ်လိုက် အသုံးပြုပါ။
 
 **၁။ အလုပ်မစမီ နောက်ဆုံးရ Code များကို အရင်ဆွဲယူပါ (အမြဲလုပ်ရန်):**
+
 ```bash
 git pull origin main
 ```
 
 **၂။ မိမိရေးသားပြီးသော Code များကို GitHub ပေါ် ပြန်တင်ရန်:**
+
 ```bash
 git status                              # မိမိပြင်ဆင်ထားသော ဖိုင်များကို စစ်ဆေးရန်
 git add .                               # ပြင်ဆင်ထားသမျှ ဖိုင်အားလုံးကို ထည့်သွင်းရန်
@@ -128,9 +137,9 @@ git push origin main                    # GitHub ပေါ်သို့ အပ
 
 ## ⚠️ ဖြစ်တတ်သော Error များနှင့် ဖြေရှင်းနည်း (Troubleshooting)
 
-* **Error 1: `localhost:3000` ဖွင့်မရခြင်း (`ERR_CONNECTION_REFUSED`)**
-  * **ဖြေရှင်းနည်း:** Browser address bar တွင် `localhost` အစား **`http://127.0.0.1:3000`** ဟု ပြောင်းရိုက်ပြီး ဖွင့်ကြည့်ပါ။ (Laragon သို့မဟုတ် XAMPP ဖွင့်ထားမိပါက ခဏပိတ်ထားပါ)။
-* **Error 2: `Found another Vite dev process... (PID XXXXX)`**
-  * **ဖြေရှင်းနည်း:** အရင် run ထားသော server မပိတ်မိဘဲ ကျန်နေခြင်းဖြစ်သည်။ Terminal တွင် `taskkill /F /PID XXXXX` (XXXXX နေရာတွင် Error တွင်ပြသော နံပါတ်ထည့်ပါ) ဟု ရိုက်ပြီး `npm run dev` ပြန် run ပါ။
-* **Error 3: `3D Model (.glb)` များ ပေါ်မလာခြင်း**
-  * **ဖြေရှင်းနည်း:** Blender မှ export ထုတ်ထားသော `.glb` ဖိုင်သည် `public/models/` folder အောက်တွင် ရှိမရှိ စစ်ဆေးပါ။ Code ထဲတွင် လမ်းကြောင်းရေးသည့်အခါ `/models/filename.glb` ဟု ရေးရပါမည် (`public/` ထည့်ရေးရန် မလိုပါ)။
+- **Error 1: `localhost:3000` ဖွင့်မရခြင်း (`ERR_CONNECTION_REFUSED`)**
+  - **ဖြေရှင်းနည်း:** Browser address bar တွင် `localhost` အစား **`http://127.0.0.1:3000`** ဟု ပြောင်းရိုက်ပြီး ဖွင့်ကြည့်ပါ။ (Laragon သို့မဟုတ် XAMPP ဖွင့်ထားမိပါက ခဏပိတ်ထားပါ)။
+- **Error 2: `Found another Vite dev process... (PID XXXXX)`**
+  - **ဖြေရှင်းနည်း:** အရင် run ထားသော server မပိတ်မိဘဲ ကျန်နေခြင်းဖြစ်သည်။ Terminal တွင် `taskkill /F /PID XXXXX` (XXXXX နေရာတွင် Error တွင်ပြသော နံပါတ်ထည့်ပါ) ဟု ရိုက်ပြီး `npm run dev` ပြန် run ပါ။
+- **Error 3: `3D Model (.glb)` များ ပေါ်မလာခြင်း**
+  - **ဖြေရှင်းနည်း:** Blender မှ export ထုတ်ထားသော `.glb` ဖိုင်သည် `public/models/` folder အောက်တွင် ရှိမရှိ စစ်ဆေးပါ။ Code ထဲတွင် လမ်းကြောင်းရေးသည့်အခါ `/models/filename.glb` ဟု ရေးရပါမည် (`public/` ထည့်ရေးရန် မလိုပါ)။
