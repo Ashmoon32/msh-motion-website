@@ -1,13 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>msh-motion-website</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MSH Motion Website</title>
+  <link rel="stylesheet" href="/src/styles/layout.css" />
+</head>
+<body>
+  <!-- 2D Environment Layer -->
+  <div id="environment-2d"></div>
+
+  <!-- 3D WebGL Canvas Layer -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- 2D UI Overlay Layer -->
+  <div id="ui-overlay">
+    <header class="navbar">
+      <div class="brand">MSH</div>
+    </header>
+
+    <section class="hero-content">
+      <h1>MSH</h1>
+      <p>သင့်စိတ်ကူးများကို လက်တွေ့အကောင်အထည်ဖော်ရန်<br>MSH နှင့်အတူ စတင်လိုက်ပါ။</p>
+      <button id="start-btn">GET STARTED <span>&rarr;</span></button>
+    </section>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
 </html>
